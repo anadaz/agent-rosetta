@@ -1,0 +1,46 @@
+# CI workflow stub for agent-rosetta.
+#
+# Today this validates shared assets that every implementation depends on:
+# the sample-data JSON is well-formed and the mock Orders API boots and
+# answers a health check. Extend with per-implementation jobs as they land
+# (matrix over implementations/*), running their setup, lint, and eval scenarios.
+
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  shared:
+    name: Validate shared assets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate sample-data JSON
+        run: |
+          for f in spec/sample-data/*.json; do
+            echo "checking $f"
+            python -m json.tool "$f" > /dev/null
+          done
+
+      - name: Smoke-test mock Orders API
+        run: |
+          python shared/mock-orders-api/server.py &
+          SERVER_PID=$!
+          sleep 2
+          curl -fsS http://localhost:8080/health
+          curl -fsS "http://localhost:8080/orders/1003?customer_id=C-100" > /dev/null
+          kill $SERVER_PID
+
+  # implementations:
+  #   strategy:
+  #     matrix:
+  #       impl: [microsoft-agent-framework, amazon-bedrock-agentcore, langgraph]
+  #   ...

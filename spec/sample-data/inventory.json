@@ -1,0 +1,9 @@
+{
+  "inventory": [
+    { "sku": "TRB-JKT-M", "product_id": "P-201", "in_stock": 12, "status": "in_stock", "restock_eta": null },
+    { "sku": "SMT-TNT-2P", "product_id": "P-202", "in_stock": 0, "status": "out_of_stock", "restock_eta": "2026-07-15" },
+    { "sku": "GLB-BAG-20", "product_id": "P-203", "in_stock": 3, "status": "low_stock", "restock_eta": null },
+    { "sku": "FTL-BOOT-8", "product_id": "P-204", "in_stock": 27, "status": "in_stock", "restock_eta": null },
+    { "sku": "PCK-ULT-45", "product_id": "P-205", "in_stock": 6, "status": "in_stock", "restock_eta": null }
+  ]
+}

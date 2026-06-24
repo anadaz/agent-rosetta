@@ -1,0 +1,28 @@
+{
+  "customers": [
+    {
+      "customer_id": "C-100",
+      "name": "Ada Lin",
+      "email": "ada.lin@example.com",
+      "tier": "gold",
+      "memory": {
+        "preferences": ["earth tones", "lightweight gear"],
+        "sizes": { "jacket": "M", "footwear": "8" },
+        "interests": ["winter trekking", "ultralight backpacking"],
+        "last_recommendation": null
+      }
+    },
+    {
+      "customer_id": "C-200",
+      "name": "Marco Reyes",
+      "email": "marco.reyes@example.com",
+      "tier": "standard",
+      "memory": {
+        "preferences": ["bright colors"],
+        "sizes": { "jacket": "L", "footwear": "11" },
+        "interests": ["trail running"],
+        "last_recommendation": null
+      }
+    }
+  ]
+}

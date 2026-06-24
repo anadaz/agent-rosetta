@@ -1,0 +1,69 @@
+{
+  "products": [
+    {
+      "product_id": "P-201",
+      "sku": "TRB-JKT-M",
+      "name": "Trailbreak Jacket",
+      "category": "jackets",
+      "price": 189.0,
+      "attributes": {
+        "waterproof_rating_mm": 15000,
+        "weight_g": 320,
+        "colors": ["slate", "moss", "clay"],
+        "sizes": ["S", "M", "L", "XL"]
+      }
+    },
+    {
+      "product_id": "P-202",
+      "sku": "SMT-TNT-2P",
+      "name": "Summit 2P Tent",
+      "category": "shelters",
+      "price": 349.0,
+      "attributes": {
+        "capacity": 2,
+        "weight_g": 1450,
+        "seasons": 3,
+        "colors": ["forest"]
+      }
+    },
+    {
+      "product_id": "P-203",
+      "sku": "GLB-BAG-20",
+      "name": "Glacier 20 Sleeping Bag",
+      "category": "sleep",
+      "price": 229.0,
+      "attributes": {
+        "temp_rating_f": 20,
+        "weight_g": 980,
+        "colors": ["midnight", "clay"],
+        "sizes": ["regular", "long"]
+      }
+    },
+    {
+      "product_id": "P-204",
+      "sku": "FTL-BOOT-8",
+      "name": "Foothold Trekking Boot",
+      "category": "footwear",
+      "price": 159.0,
+      "attributes": {
+        "waterproof": true,
+        "weight_g": 520,
+        "colors": ["earth", "graphite"],
+        "sizes": ["7", "8", "9", "10", "11", "12"]
+      }
+    },
+    {
+      "product_id": "P-205",
+      "sku": "PCK-ULT-45",
+      "name": "Ultralight 45 Pack",
+      "category": "packs",
+      "price": 199.0,
+      "attributes": {
+        "volume_l": 45,
+        "weight_g": 760,
+        "colors": ["moss", "slate"],
+        "sizes": ["one-size"]
+      }
+    }
+  ]
+}
